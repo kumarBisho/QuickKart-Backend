@@ -6,3 +6,10 @@ export const PRODUCT_UNITS = [
   "ML",
   "PACK",
 ] as const;
+
+export type ProductUnit = (typeof PRODUCT_UNITS)[number];
+
+export const DISCRETE_PRODUCT_UNITS: ReadonlySet<ProductUnit> = new Set([
+  "PIECE",
+  "PACK",
+]);
